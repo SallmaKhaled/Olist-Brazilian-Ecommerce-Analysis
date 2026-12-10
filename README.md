@@ -6,10 +6,8 @@ This project provides an end-to-end data analysis and interactive business intel
 ---
 
 ## 👥 Team Members
-* **[Your Name — e.g., Salma ...]** — Team Leader / Data Analyst
-* **[Member 2 Name]** — Data Analyst
-* **[Member 3 Name]** — Data Analyst
-* **[Member 4 Name]** — Data Analyst
+* **[Salma Khaled]** — Team Leader / Data Analyst
+* **[Ahmed Samy]** — Data Analyst
 
 ---
 
@@ -45,7 +43,7 @@ The interactive dashboard tracks the following core business and operational met
 ---
 
 ## 👨‍🏫 Instructor
-* **[Instructor's Name]** — Data Analysis Track Instructor
+* **[Kareem Bakli]** — Data Analysis Track Instructor
 
 ---
 
