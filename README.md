@@ -12,11 +12,20 @@ The main goal is to evaluate revenue growth, logistics and delivery efficiency, 
 
 ---
 
-## 🖥️ Interactive Dashboard Preview
+## 🖥️ Interactive Dashboards Preview
+
+### 1. Tableau Public Dashboard
 
 [![Olist Brazilian E-Commerce Dashboard](olist_dashboard.png.png)](https://public.tableau.com/views/Olist_Brazilian_Dashboard/OlistDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 > *Click the dashboard preview above to explore the live interactive version on Tableau Public.*
+
+---
+
+### 2. Power BI Dashboard
+[![Olist Power BI Dashboard]([PASTE_POWERBI_GITHUB_ASSET_URL_HERE](https://github.com/user-attachments/assets/68aecd56-aba6-415e-a850-7e6eb590bbe5))](PASTE_POWERBI_WEB_OR_DRIVE_LINK_HERE)
+
+> *Click the preview above to view/download the interactive Power BI report.*
 
 ---
 
