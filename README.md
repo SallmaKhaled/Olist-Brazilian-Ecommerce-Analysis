@@ -67,13 +67,12 @@ This project delivers an end-to-end data analytics pipeline for the **Olist Braz
 
 
 ## 🛠️ Roles & Responsibilities
-
-**Salma Khaled:**
-Data cleaning, preprocessing, relational merging, and feature engineering using **Python**.
-Writing analytical queries and extracting business insights using **SQL**.
-Designing, building, and publishing the interactive **Tableau** dashboard.
-**Ahmed Samy:**
-Data modeling, DAX measures, and designing the interactive **Power BI** dashboard.
+- **Salma Khaled:**
+  - Data cleaning, preprocessing, relational merging, and feature engineering using **Python**.
+  - Writing analytical queries and extracting business insights using **SQL**.
+  - Designing, building, and publishing the interactive **Tableau** dashboard.
+- **Ahmed Samy:**
+  - Data modeling, DAX measures, and designing the interactive **Power BI** dashboard.
 
 ---
 
