@@ -8,16 +8,6 @@
 
 > **End-to-End Analytics & Business Intelligence Solution** analyzing **98,666 orders** (`112,650` order items) across Brazil from **September 2016 to September 2018**.
 
----
-
-## 📑 Table of Contents
-- [Project Overview](#-project-overview)
-- [Interactive Dashboards Preview](#️-interactive-dashboards-preview)
-- [Executive KPIs & Key Insights](#-executive-kpis--key-insights)
-- [Methodology & Work Plan](#️-methodology--work-plan)
-- [Repository Structure](#-repository-structure)
-- [Project Deliverables & Links](#-project-deliverables--links)
-- [Team & Supervision](#-team--supervision)
 
 ---
 
