@@ -10,6 +10,18 @@
 
 
 ---
+## 📑 Table of Contents
+- [Project Overview](#-project-overview)
+- [Interactive Dashboards Preview](#️-interactive-dashboards-preview)
+- [Team Members](#-team-members)
+- [Instructor](#-instructor)
+- [Roles & Responsibilities](#️-roles--responsibilities)
+- [Executive KPIs & Key Insights](#-executive-kpis--key-insights)
+- [Methodology & Work Plan](#️-methodology--work-plan)
+- [Project Deliverables & Links](#-project-deliverables--links)
+- [Repository Structure](#-repository-structure)
+
+---
 
 ## 💡 Project Overview
 This project delivers an end-to-end data analytics pipeline for the **Olist Brazilian E-Commerce** marketplace (`Sep 2016 – Sep 2018`). Starting from **9 relational raw tables**, the data was cleaned, merged, and enriched in **Python** into a master analytical dataset (`olist_cleaned_merged.csv` with `112,650` records and `42` features), queried using **SQL** to uncover operational bottlenecks, and visualized through dual interactive BI dashboards in **Tableau** and **Power BI**.
