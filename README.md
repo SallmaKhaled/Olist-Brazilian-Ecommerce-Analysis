@@ -110,8 +110,6 @@ This project delivers an end-to-end data analytics pipeline for the **Olist Braz
 ## 📂 Repository Structure
 
 ```text
-├── assets/                          # Dashboard preview screenshots for README
-├── Raw Data/                        # Original 9 Olist Brazilian E-Commerce CSV files
 ├── Brazilian_Python.ipynb           # Data cleaning, merging & feature engineering notebook
 ├── Python_code_for_SQL_Brazilian.ipynb # Database ingestion & SQL integration workflow
 ├── Brazilian_SQL.sql                # Analytical SQL queries (sales, logistics, reviews)
