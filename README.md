@@ -51,10 +51,8 @@ This project delivers an end-to-end data analytics pipeline for the **Olist Braz
 
 
 ## 👥 Team Members
-
-**Salma Khaled**
-**Ahmed Samy**
-
+- **Salma Khaled**
+- **Ahmed Samy**
 
 ---
 
