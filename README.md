@@ -125,6 +125,15 @@ This project delivers an end-to-end data analytics pipeline for the **Olist Braz
 
 ```text
 ├── assets/                             # Dashboard preview screenshots
+├── raw_data/                           # Raw Olist source datasets
+│   ├── olist_customers_dataset.csv
+│   ├── olist_order_items_dataset.csv
+│   ├── olist_order_payments_dataset.csv
+│   ├── olist_order_reviews_dataset.csv
+│   ├── olist_orders_dataset.csv
+│   ├── olist_products_dataset.csv
+│   ├── olist_sellers_dataset.csv
+│   └── product_category_name_translation.csv
 ├── Brazilian_Python.ipynb              # Data cleaning, merging & feature engineering notebook
 ├── Python_code_for_SQL_Brazilian.ipynb # Database ingestion & SQL integration workflow
 ├── Brazilian_SQL.sql                   # Analytical SQL queries (sales, logistics, reviews)
