@@ -23,7 +23,7 @@ The main goal is to evaluate revenue growth, logistics and delivery efficiency, 
 ---
 
 ### 2. Power BI Dashboard
-![Olist Power BI Dashboard](assets/powerbi_dashboard.png)
+[![Olist Power BI Dashboard](assets/powerbi_dashboard.png)](https://pbixtohtml.varnitsingh.com/d/c9tw3qhayt)
 
 > *The interactive Power BI report is available in the [Google Drive project folder](https://drive.google.com/drive/folders/1AddN39SLopkrXNomcHhxlTb9B5_qL3IG?usp=drive_link).*
 
