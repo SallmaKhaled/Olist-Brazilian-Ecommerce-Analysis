@@ -98,6 +98,15 @@ This project delivers an end-to-end data analytics pipeline for the **Olist Braz
 
 ---
 
+## 🔗 Project Deliverables & Links
+- **📁 Full Project Repository (Datasets, Python, SQL, Power BI `.pbix` & Tableau):**
+  [Access Google Drive Folder](https://drive.google.com/drive/folders/1AddN39SLopkrXNomcHhxlTb9B5_qL3IG?usp=drive_link)
+- **📊 Live Tableau Public Dashboard:**
+  [Explore Interactive Tableau Dashboard](https://public.tableau.com/views/Olist_Brazilian_Dashboard/OlistDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+- **📈 Live Power BI Web Preview:**
+  [Explore Interactive Power BI Dashboard](https://pbixtohtml.varnitsingh.com/d/c9tw3qhayt)
+---
+
 ## 📂 Repository Structure
 
 ```text
