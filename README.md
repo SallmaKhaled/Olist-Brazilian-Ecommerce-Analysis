@@ -14,7 +14,7 @@ The main goal is to evaluate revenue growth, logistics and delivery efficiency, 
 
 ## 🖥️ Interactive Dashboard Preview
 
-[![Olist Brazilian E-Commerce Dashboard]([olist_dashboard.png](https://github.com/user-attachments/assets/444c9326-3eff-4566-aad4-f8e6d7908f8a))](https://public.tableau.com/views/Olist_Brazilian_Dashboard/OlistDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+[![Olist Brazilian E-Commerce Dashboard]([olist_dashboard.png.png)](https://public.tableau.com/views/Olist_Brazilian_Dashboard/OlistDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 > *Click the dashboard preview above to explore the live interactive version on Tableau Public.*
 
