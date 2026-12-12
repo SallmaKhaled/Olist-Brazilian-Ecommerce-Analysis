@@ -126,4 +126,4 @@ This project delivers an end-to-end data analytics pipeline for the **Olist Braz
 ├── Python_code_for_SQL_Brazilian.ipynb # Database ingestion & SQL integration workflow
 ├── Brazilian_SQL.sql                # Analytical SQL queries (sales, logistics, reviews)
 ├── Brazilian_Dashboard_Final.twb    # Final Tableau workbook
-└── README.md                        # Project documentation & executive summary
+└── README.md                        # Project documentation & executive summary```
